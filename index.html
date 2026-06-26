@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Ashis Mondal</title>
+  <meta name="description" content="Ashis Mondal – B.Tech IT 2nd Year Student crafting digital experiences.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons (CDN) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar">
+    <div class="nav-container">
+      <button class="nav-logo" onclick="scrollToSection('hero')">ASHIS MONDAL</button>
+
+      <nav class="nav-links">
+        <button onclick="scrollToSection('about')">About</button>
+        <button onclick="scrollToSection('projects')">Projects</button>
+        <button onclick="scrollToSection('resume')">Resume</button>
+        <button onclick="scrollToSection('contact')">Contact</button>
+        <button onclick="scrollToSection('feedback')">Feedback</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" title="Toggle theme">
+          <i data-lucide="sun" class="icon"></i>
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" title="Menu">
+          <i data-lucide="menu" class="icon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu" class="mobile-nav hidden">
+      <button onclick="scrollToSection('about')">About</button>
+      <button onclick="scrollToSection('projects')">Projects</button>
+      <button onclick="scrollToSection('resume')">Resume</button>
+      <button onclick="scrollToSection('contact')">Contact</button>
+      <button onclick="scrollToSection('feedback')">Feedback</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+
+          <!-- Left: Text -->
+          <div class="hero-text">
+            <div class="availability-badge">
+              <span class="ping-dot">
+                <span class="ping-ring"></span>
+                <span class="ping-core"></span>
+              </span>
+              <span>Available for Internships</span>
+            </div>
+
+            <h1>Hi, I'm <span class="gradient-text">ASHIS MONDAL</span>.</h1>
+            <h2>B.Tech IT 2nd Year Student crafting digital experiences.</h2>
+            <p>Passionate about building scalable applications, learning new technologies, and turning ambitious ideas into reality. Always exploring the bleeding edge of software engineering.</p>
+
+            <div class="hero-buttons">
+              <button class="btn btn-primary" onclick="scrollToSection('projects')">
+                View My Work <i data-lucide="arrow-right" class="icon"></i>
+              </button>
+              <button class="btn btn-outline" onclick="scrollToSection('contact')">
+                Contact Me
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Photo -->
+          <div class="hero-photo-wrap">
+            <div class="photo-glow"></div>
+            <img src="ashispassphoto.jpeg" alt="ASHIS MONDAL" class="profile-photo">
+            <span class="photo-caption">ASHIS MONDAL</span>
+          </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator" onclick="scrollToSection('about')">
+          <span>Scroll</span>
+          <i data-lucide="chevron-down" class="icon bounce"></i>
+        </div>
+      </div>
+
+      <!-- Background blobs -->
+      <div class="blob blob-right"></div>
+      <div class="blob blob-left"></div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about">
+      <div class="section-container">
+        <div class="section-header">
+          <h2>About Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I am a second-year Information Technology student with a deep passion for software development and system architecture. My journey into tech started with a curiosity about how things work under the hood, and it has evolved into a relentless drive to build elegant, efficient solutions.</p>
+            <p>When I'm not coding, I'm usually reading up on the latest tech trends, participating in hackathons, or optimizing my development workflow. I believe in writing code that is not just functional, but maintainable and scalable.</p>
+          </div>
+
+          <div class="about-cards">
+            <div class="card stat-card">
+              <div class="card-icon"><i data-lucide="graduation-cap" class="icon"></i></div>
+              <div>
+                <h3>Education</h3>
+                <p>B.Tech IT, 2nd Year</p>
+              </div>
+            </div>
+            <div class="card stat-card">
+              <div class="card-icon"><i data-lucide="award" class="icon"></i></div>
+              <div>
+                <h3>12th Grade</h3>
+                <p>74.6% — Board Exams</p>
+              </div>
+            </div>
+            <div class="card stat-card">
+              <div class="card-icon"><i data-lucide="star" class="icon"></i></div>
+              <div>
+                <h3>College SGPA</h3>
+                <p>8.79 — B.Tech IT</p>
+              </div>
+            </div>
+            <div class="card stat-card">
+              <div class="card-icon"><i data-lucide="code-xml" class="icon"></i></div>
+              <div>
+                <h3>Technical Focus</h3>
+                <p>Full-stack Web Dev, DSA</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="bg-muted">
+      <div class="section-container">
+        <div class="section-header">
+          <h2>Featured Work</h2>
+          <div class="section-line"></div>
+          
+          
+          <!-- <p class="section-desc">A selection of my recent projects. Update these placeholders with your real projects.</p> -->
+           
+          
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <div class="card project-card">
+            <div class="project-header">
+              <h3>Project Alpha</h3>
+              <p>A comprehensive full-stack application built to solve real-world problems. Features include real-time updates, secure authentication, and a responsive modern UI.</p>
+            </div>
+            <div class="project-tags">
+              <span class="badge">React</span>
+              <span class="badge">Node.js</span>
+              <span class="badge">TypeScript</span>
+              <span class="badge">Tailwind CSS</span>
+            </div>
+            <div class="project-footer">
+              <a href="#" target="_blank" class="btn btn-primary btn-sm">
+                <i data-lucide="external-link" class="icon"></i> View Project
+              </a>
+              <a href="#" target="_blank" class="btn btn-outline btn-sm">
+                <i data-lucide="github" class="icon"></i> GitHub
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="card project-card">
+            <div class="project-header">
+              <h3>Project Beta</h3>
+              <p>An innovative tool designed to streamline workflows for developers. Includes an intuitive dashboard, complex data visualization, and seamless API integrations.</p>
+            </div>
+            <div class="project-tags">
+              <span class="badge">Next.js</span>
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">Prisma</span>
+              <span class="badge">Framer Motion</span>
+            </div>
+            <div class="project-footer">
+              <a href="#" target="_blank" class="btn btn-primary btn-sm">
+                <i data-lucide="external-link" class="icon"></i> View Project
+              </a>
+              <a href="#" target="_blank" class="btn btn-outline btn-sm">
+                <i data-lucide="github" class="icon"></i> GitHub
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="card project-card">
+            <div class="project-header">
+              <h3>Project Gamma</h3>
+              <p>A performance-focused mobile-first web application. Built with a focus on accessibility, offline capabilities, and lightning-fast load times.</p>
+            </div>
+            <div class="project-tags">
+              <span class="badge">React Native</span>
+              <span class="badge">Firebase</span>
+              <span class="badge">Redux</span>
+              <span class="badge">Expo</span>
+            </div>
+            <div class="project-footer">
+              <a href="#" target="_blank" class="btn btn-primary btn-sm">
+                <i data-lucide="external-link" class="icon"></i> View Project
+              </a>
+              <a href="#" target="_blank" class="btn btn-outline btn-sm">
+                <i data-lucide="github" class="icon"></i> GitHub
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESUME SECTION ===== -->
+    <section id="resume">
+      <div class="section-container">
+        <div class="section-header">
+          <h2>Resume</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="resume-grid">
+          <div class="resume-text">
+            <p>Download my resume to get a complete overview of my academic background, technical skills, and projects. I keep it concise, current, and honest.</p>
+            <!-- <p class="note">Update the resume link below with your actual resume URL (Google Drive, Dropbox, or a direct PDF link).</p> -->
+            <div class="resume-buttons">
+              <a href="https://1drv.ms/w/c/2D45E10DD3AC11BF/IQDxJps0uRoWS5UB9XfNZPm_AZ0AlIreNS90ysFS9MYfZms?e=uwBzwa" target="_blank" class="btn btn-primary">
+                <i data-lucide="download" class="icon"></i> Download Resume
+              </a>
+               <a href="https://1drv.ms/w/c/2D45E10DD3AC11BF/IQDxJps0uRoWS5UB9XfNZPm_AZ0AlIreNS90ysFS9MYfZms?e=uwBzwa" target="_blank" class="btn btn-outline">
+                
+                <i data-lucide="file-text" class="icon"></i> View Online
+              </a>
+            </div>
+          </div>
+
+          <div class="resume-stats">
+            <div class="card resume-stat-card">
+              <div class="card-icon"><i data-lucide="award" class="icon"></i></div>
+              <div>
+                <p class="label">12th Grade</p>
+                <p class="value">74.6%</p>
+                <p class="sublabel">Board Examinations</p>
+              </div>
+            </div>
+            <div class="card resume-stat-card">
+              <div class="card-icon"><i data-lucide="star" class="icon"></i></div>
+              <div>
+                <p class="label">College SGPA</p>
+                <p class="value">8.79</p>
+                <p class="sublabel">B.Tech IT — 2nd Year</p>
+              </div>
+            </div>
+            <div class="card resume-stat-card">
+              <div class="card-icon"><i data-lucide="book-open" class="icon"></i></div>
+              <div>
+                <p class="label">Current Program</p>
+                <p class="value">B.Tech IT</p>
+                <p class="sublabel">2nd Year Student</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="bg-muted">
+      <div class="section-container">
+        <div class="section-header">
+          <h2>Get In Touch</h2>
+          <div class="section-line"></div>
+          <p class="section-desc">Whether you have a project in mind, want to collaborate, or just want to say hello — my inbox is always open.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div>
+            <h3 class="contact-group-title">Contact Info</h3>
+            <div class="contact-cards">
+              <div class="card contact-card">
+                <a href="amondal73837383@gmail.com" class="contact-link">
+                  <div class="card-icon"><i data-lucide="mail" class="icon"></i></div>
+                  <div>
+                    <p class="label">Email</p>
+                    <p class="value">amondal73837383@gmail.com</p>
+                    <p class="sublabel">Best way to reach me</p>
+                  </div>
+                  <i data-lucide="external-link" class="icon ext-icon"></i>
+                </a>
+              </div>
+              <div class="card contact-card">
+                <a href="tel:+919332809303" class="contact-link">
+                  <div class="card-icon"><i data-lucide="phone" class="icon"></i></div>
+                  <div>
+                    <p class="label">Phone</p>
+                    <p class="value">+91 93328 09303</p>
+                    <p class="sublabel">Available on weekdays</p>
+                  </div>
+                  <i data-lucide="external-link" class="icon ext-icon"></i>
+                </a>
+              </div>
+              <div class="card contact-card">
+                <div class="contact-link">
+                  <div class="card-icon"><i data-lucide="map-pin" class="icon"></i></div>
+                  <div>
+                    <p class="label">Location</p>
+                    <p class="value">India, West Bengal</p>
+                    <p class="sublabel">Open to remote opportunities</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Profiles -->
+          <div>
+            <h3 class="contact-group-title">Social Profiles</h3>
+            <div class="contact-cards">
+              <div class="card contact-card">
+                <a href="https://github.com/amondal73837383-ux" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <div class="card-icon"><i data-lucide="github" class="icon"></i></div>
+                  <div>
+                    <p class="label">GitHub</p>
+                    <p class="value">@amondal73837383-ux</p>
+                    <p class="sublabel">Check out my repos</p>
+                  </div>
+                  <i data-lucide="external-link" class="icon ext-icon"></i>
+                </a>
+              </div>
+              <div class="card contact-card">
+                <a href="https://www.linkedin.com/in/ashis-mondal-822340383?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <div class="card-icon"><i data-lucide="linkedin" class="icon"></i></div>
+                  <div>
+                    <p class="label">LinkedIn</p>
+                    <p class="value">Ashis Mondal</p>
+                    <p class="sublabel">Let's connect professionally</p>
+                  </div>
+                  <i data-lucide="external-link" class="icon ext-icon"></i>
+                </a>
+              </div>
+              <div class="info-box">
+               <!-- <p><span class="bold">Note:</span> Update the contact details and social links above with your actual information.</p> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEEDBACK SECTION ===== -->
+    <section id="feedback">
+      <div class="section-container">
+        <div class="section-header">
+          <h2>Send Feedback</h2>
+          <div class="section-line"></div>
+          <p class="section-desc">Have thoughts, suggestions, or a project proposal? Drop me a message — I read every single one.</p>
+        </div>
+
+        <div class="feedback-grid">
+          <!-- Left info -->
+          <div class="feedback-info">
+            <div class="card feedback-type-card">
+              <div class="card-icon"><i data-lucide="message-square" class="icon"></i></div>
+              <div>
+                <p class="bold">General Feedback</p>
+                <p class="sublabel">Thoughts on my portfolio or work</p>
+              </div>
+            </div>
+            <div class="card feedback-type-card">
+              <div class="card-icon"><i data-lucide="send" class="icon"></i></div>
+              <div>
+                <p class="bold">Project Inquiry</p>
+                <p class="sublabel">Let's collaborate on something great</p>
+              </div>
+            </div>
+            <div class="info-box">
+              <p>I typically respond within <span class="bold">24–48 hours</span>. For urgent matters, reach out via email or phone number.</p>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="card feedback-form-card">
+            <form id="feedback-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="f-name">Name</label>
+                  <input type="text" id="f-name" name="name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                  <label for="f-email">Email</label>
+                  <input type="email" id="f-email" name="email" placeholder="your@email.com" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="f-subject">Subject</label>
+                <select id="f-subject" name="subject">
+                  <option value="">Select a subject</option>
+                  <option value="general">General Feedback</option>
+                  <option value="project">Project Inquiry</option>
+                  <option value="collaboration">Collaboration</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-message">Message</label>
+                <textarea id="f-message" name="message" rows="5" placeholder="Write your message here..." maxlength="1000"></textarea>
+                <p id="char-count" class="char-count">0/1000</p>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <i data-lucide="send" class="icon"></i> Send Message
+              </button>
+              <p id="form-status" class="form-status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <span class="footer-logo">ASHIS MONDAL</span>
+        <p>B.Tech IT Student · 2nd Year</p>
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/amondal73837383-ux" target="_blank" rel="noopener noreferrer" class="social-icon">
+          <i data-lucide="github" class="icon"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/ashis-mondal-822340383?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon">
+          <i data-lucide="linkedin" class="icon"></i>
+        </a>
+      </div>
+      <p class="footer-copy">© 2026 ASHIS MONDAL. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
